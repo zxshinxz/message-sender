@@ -1,0 +1,30 @@
+.DS_Store
+
+# Go build/test output
+bin/
+build/
+dist/
+tmp/
+*.test
+*.out
+*.prof
+coverage.out
+coverage.txt
+
+# Local binaries commonly produced from this repo
+/sender
+/ledger-updater
+/status-checker
+/mock-provider
+/provider-bench
+
+# Local config/secrets
+.env
+.env.*
+!.env.example
+*.local
+*.log
+
+# IDE/user files
+.idea/
+.vscode/
